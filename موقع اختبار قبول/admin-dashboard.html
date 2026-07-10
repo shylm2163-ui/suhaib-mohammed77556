@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم الإدارية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dash-header">
+            <h2>لوحة إدارة المنسقين والطلاب</h2>
+            <button id="logoutBtn" class="btn-danger">تسجيل الخروج</button>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>إجمالي المنسقين (الطلاب)</h3>
+                <p id="totalApplicants">0</p>
+            </div>
+            <div class="stat-card approved">
+                <h3>المقبولين</h3>
+                <p id="approvedCount">0</p>
+            </div>
+        </div>
+
+        <h3>قائمة طلبات التنسيق الحالية</h3>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>الرقم البنكي/السند</th>
+                        <th>اسم الطالب</th>
+                        <th>البريد الإلكتروني</th>
+                        <th>الكلية والتخصص</th>
+                        <th>حالة الدفع والطلب</th>
+                        <th>الإجراءات</th>
+                    </tr>
+                </thead>
+                <tbody id="applicantsTableBody">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
+

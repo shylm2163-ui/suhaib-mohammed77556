@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة التنسيق الإلكترونية | تسجيل الطالب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>يقدم لكم معهد السلام: بوابة التنسيق الالكتروني</h2>
+        <p class="subtitle">يرجى إدخال بياناتك بدقة للالتحاق بالاختبار</p>
+        
+        <form id="registrationForm" novalidate >
+            <div class="form-group">
+                <label for="studentName">اسم الطالب رباعي:</label>
+                <input type="text" id="studentName" required minlength="10" placeholder="example: محمد عبدالسلام حمود عبدالغني">
+                <span class="error-msg" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="studentEmail">البريد الإلكتروني:</label>
+                <input type="email" id="studentEmail" required placeholder="example: suhaib782@gmail.com">
+                <span class="error-msg" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="college">الكلية:</label>
+                <select id="college" required>
+                    <option value="">اختر الكلية...</option>
+                    <option value="الهندسة وتقنية المعلومات">الهندسة وتقنية المعلومات</option>
+                    <option value="العلوم الطبية">العلوم الطبية</option>
+                    <option value="العلوم الإدارية">العلوم الإدارية</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="department">التخصص المطلوب:</label>
+                <select id="department" required disabled >
+                    <option value="">اختر الكلية أولاً...</option>
+                    <option value="العلوم الطبية">صيدلية</option>
+                    <option value="العلوم الطبية">مختبرات</option>
+                    <option value="العلوم الطبية">طب بشري</option>
+                </select>
+            </div>
+
+            <div class="payment-section">
+                <h3>تفاصيل رسوم التنسيق</h3>
+                <p>المبلغ المطلوب: <strong class="fee">3000 ريال</strong> إلى حساب الإدارة رقم: <span class="account-num">123456-789</span></p>
+                
+                <div class="form-group">
+                    <label for="paymentRef">رقم إشعار/سند الدفع البنكي:</label>
+                    <input type="text" id="paymentRef" placeholder="أدخل الرقم المكون من 6 أرقام على الأقل" required>
+                    <span class="error-msg" id="paymentError"></span>
+                </div>
+            </div>
+
+            <button type="submit" class="btn">إرسال طلب التنسيق</button>
+        </form>
+        <div class="footer-links">
+            <a href="admin-login.html">لوحة الإدارة</a>
+        </div>
+    </div>
+    <nav>
+        <div>
+            <h4>مصمم الموقع:صهيب محمد عبدالغني سعيد</h4>
+            <h4>للتواصل على الرقم:775562901</h4>
+        </div>
+    </nav>
+
+    <script src="student.js"></script>
+</body>
+</html>
+
